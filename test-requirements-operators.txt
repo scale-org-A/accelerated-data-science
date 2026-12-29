@@ -1,0 +1,8 @@
+-r test-requirements.txt
+-e ".[forecast]"
+-e ".[anomaly]"
+#-e ".[recommender]"
+plotly
+pandas>=2.0.0
+protobuf==5.29.6
+fire

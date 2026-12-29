@@ -1,0 +1,11 @@
+{
+  "kind": "evaluation_service_config",
+  "ui_config": {
+    "metrics": [],
+    "model_params": {
+      "default": {}
+    },
+    "shapes": []
+  },
+  "version": "1.0"
+}
